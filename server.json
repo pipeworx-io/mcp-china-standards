@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/china-standards",
+  "title": "China Standards",
+  "description": "MCP server for china-standards",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/china-standards",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-china-standards",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/china-standards/mcp"
+    }
+  ]
+}

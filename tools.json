@@ -1,0 +1,46 @@
+[
+  {
+    "name": "china_standards_search",
+    "description": "Search China national standards by Chinese title keyword or GB/GB-T code, with mandatory-only and current-only filters; returns code, title, status, dates, and publisher metadata.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Chinese title keyword or standard code, for example 家用和类似用途电器的安全 or GB/T 9573-2013"
+        },
+        "query_type": {
+          "type": "string",
+          "enum": [
+            "title",
+            "code"
+          ],
+          "description": "Interpret query as a title keyword or standard code; defaults to title"
+        },
+        "mandatory_only": {
+          "type": "boolean",
+          "description": "Return only mandatory standards"
+        },
+        "current_only": {
+          "type": "boolean",
+          "description": "Return only standards currently in force"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "description": "1-based result page"
+        },
+        "page_size": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "description": "Results per page, maximum 50"
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  }
+]
